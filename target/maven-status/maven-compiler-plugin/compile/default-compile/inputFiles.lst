@@ -1,0 +1,7 @@
+/Users/rensbressers/FunProjects/blitz/blitz-exercise-repos/oop-exercises/solid-exercise-dependency-inversion-principle/src/main/java/com/example/payment/PaymentResult.java
+/Users/rensbressers/FunProjects/blitz/blitz-exercise-repos/oop-exercises/solid-exercise-dependency-inversion-principle/src/main/java/com/example/payment/PaymentProcessor.java
+/Users/rensbressers/FunProjects/blitz/blitz-exercise-repos/oop-exercises/solid-exercise-dependency-inversion-principle/src/main/java/com/example/payment/Payment.java
+/Users/rensbressers/FunProjects/blitz/blitz-exercise-repos/oop-exercises/solid-exercise-dependency-inversion-principle/src/main/java/com/example/payment/User.java
+/Users/rensbressers/FunProjects/blitz/blitz-exercise-repos/oop-exercises/solid-exercise-dependency-inversion-principle/src/main/java/com/example/payment/StripeGateway.java
+/Users/rensbressers/FunProjects/blitz/blitz-exercise-repos/oop-exercises/solid-exercise-dependency-inversion-principle/src/main/java/com/example/payment/PaymentProcessorService.java
+/Users/rensbressers/FunProjects/blitz/blitz-exercise-repos/oop-exercises/solid-exercise-dependency-inversion-principle/src/main/java/com/example/payment/PayPalGateway.java
