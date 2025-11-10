@@ -3,11 +3,11 @@ package nl.blitz.payment;
 /**
  * Contract for payment processing operations.
  * 
- * IMPORTANT: This interface should remain UNTOUCHED during refactoring exercises.
- * It defines the public API that PaymentProcessor must implement.
+ * IMPORTANT: This interface should remain UNTOUCHED during refactoring exercises. It defines the
+ * public API that PaymentProcessor must implement.
  */
 public interface PaymentProcessorService {
-    
+
     /**
      * Processes a payment for the given user and amount.
      * 
@@ -17,7 +17,7 @@ public interface PaymentProcessorService {
      * @return PaymentResult containing the result of the payment operation
      */
     PaymentResult processPayment(User user, double amount, String gatewayType);
-    
+
     /**
      * Processes a refund for the given payment.
      * 
@@ -27,6 +27,5 @@ public interface PaymentProcessorService {
      */
     PaymentResult refundPayment(String paymentId, String gatewayType);
 }
-
 
 
